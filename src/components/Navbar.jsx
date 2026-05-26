@@ -1,9 +1,12 @@
 import React, { useState } from "react";
 import images from "../assets/images";
 import { Search, UserCircle, ShoppingBag, MenuIcon, X } from "lucide-react";
+import { useAuth } from "../context/AuthContext";
 
 const Navbar = () => {
   const [msOpen, setMsOpen] = useState(false);
+
+  const { user } = useAuth()
 
   return (
     <>
@@ -15,6 +18,7 @@ const Navbar = () => {
 
           <div className="flex-1">
             <img src={images.energize_logo} alt="" />
+            <h1>{ user.name }</h1>
           </div>
 
           <div className="hidden md:flex flex-6 align-middle justify-end gap-6 font-medium">
