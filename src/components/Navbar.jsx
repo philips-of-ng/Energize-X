@@ -40,14 +40,12 @@ const Navbar = () => {
           </div>
 
           <div className="flex flex-4 md:hidden justify-end items-center gap-4">
-            <button onClick={() => {
-              msOpen ? setMsOpen(false) : setMsOpen(true)
-            }}>
-
-            {
-              msOpen ? ( <X /> ) : ( <Search /> )
-            }
-
+            <button
+              onClick={() => {
+                msOpen ? setMsOpen(false) : setMsOpen(true);
+              }}
+            >
+              {msOpen ? <X /> : <Search />}
             </button>
 
             <button className="flex gap-2.5 align-middle">
